@@ -6,7 +6,7 @@ An offline-capable forecasting and decision-support system that predicts system-
 
 [![Watch the demo video: the Daily Planning page with the bike-move schedule and hourly forecast](docs/demo/demo-poster.jpg)](docs/demo/bike-share-demo.mp4)
 
-[Watch the 4-minute demo](docs/demo/bike-share-demo.mp4) (MP4, with captions). It is a recording of this app, narrated by a computer voice. It covers a normal day, switching models, Christmas Day, the model comparison, a check of the explanations, and what the model knows at midnight.
+[Watch the 4-minute demo](docs/demo/bike-share-demo.mp4) (MP4, with captions), or [download the sharper version](https://github.com/Pranav-G20/Bike-Share-Demand-Planner/releases/download/v1.0.0/bike-share-demo.mp4) (26 MB). It is a recording of this app, narrated by a computer voice. It covers a normal day, switching models, Christmas Day, the model comparison, a check of the explanations, and what the model knows at midnight.
 
 ## Screenshots
 
