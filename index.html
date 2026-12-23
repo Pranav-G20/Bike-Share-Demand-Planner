@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bike-Share Demand Planner demo</title>
+<meta name="description" content="A 4-minute demo of a dashboard that forecasts bike rentals 24 hours ahead and shows when to move bikes.">
+<style>
+@font-face { font-family: "Public Sans"; src: url("PublicSans.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.5 "Public Sans", system-ui, sans-serif; color: #fff; background: #0D3325; }
+main { max-width: 1200px; margin: 0 auto; padding: clamp(24px, 4vw, 56px) clamp(16px, 4vw, 40px); }
+h1 { font-size: clamp(28px, 4vw, 44px); line-height: 1.1; letter-spacing: -.02em; font-weight: 680; margin: 0; }
+p { max-width: 62ch; margin: 10px 0 24px; color: #DCE8E1; }
+video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #13231B; border-radius: 8px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 20px; }
+a { color: #fff; padding: 8px 0; text-underline-offset: 4px; }
+a:focus-visible, video:focus-visible { outline: 3px solid #FFD21F; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Bike-Share Demand Planner</h1>
+<p>It forecasts bike rentals for the next 24 hours, shows when to move bikes, and explains why. This 4-minute demo has captions and a computer voice.</p>
+<video controls playsinline preload="metadata" poster="demo-poster.jpg" src="bike-share-demo.mp4" aria-label="Demo of the Bike-Share Demand Planner"></video>
+<nav><a href="https://github.com/Pranav-G20/Bike-Share-Demand-Planner">View the code</a><a href="bike-share-demo.mp4" download>Download the video</a></nav>
+</main>
+</body>
+</html>
