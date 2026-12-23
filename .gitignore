@@ -1,0 +1,38 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / OS files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs and local env files
+*.log
+.env
+.env.*
+
+# Processed data and artifacts are committed so the dashboard runs from a fresh clone
+
+# Local tooling, coverage and release archives
+.claude/
+.coverage
+*.zip
+!data/raw/*.zip

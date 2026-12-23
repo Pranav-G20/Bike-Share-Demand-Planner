@@ -1,0 +1,24 @@
+[theme]
+base = "light"
+primaryColor = "#0B6B45"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5F1"
+textColor = "#13231B"
+borderColor = "#CBD5CD"
+baseRadius = "small"
+font = "Public Sans, sans-serif"
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/PublicSans.woff2"
+weight = "100 900"
+style = "normal"
+
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
